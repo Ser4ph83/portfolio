@@ -1,0 +1,14 @@
+body {
+    background-color: bisque;
+    color: darkgray;
+    text-align: center;
+}
+
+.titulo {
+    font-size: 40px;
+}
+
+.re {
+    font-size: 45px;
+    color: hotpink;
+}
